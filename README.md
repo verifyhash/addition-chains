@@ -1,4 +1,4 @@
-# VerifyHash — Best-Known Public Bounds for Elliptic-Curve & Zero-Knowledge Addition Chains
+# VerifyHash — Verified Explicit Constructions & Bounds for Elliptic-Curve & Zero-Knowledge Addition Chains
 
 Independently verified constructive mathematical & cryptographic releases by [VerifyHash](https://verifyhash.com).
 Each subdirectory under `releases/` is **100% self-contained and immutable**, carrying its own standalone verifier, `PRIOR_ART_PROOF.json`, `SHA256SUMS`, exact-second RFC-3161 (`SHA256SUMS.tsr`) timestamp, and independent Bitcoin mainnet OpenTimestamps (`SHA256SUMS.ots`) proof.
