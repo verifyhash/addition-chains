@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Shorter Constant-Time Addition Chains for NIST PQC SQIsign, BLS24-315, BLS24-317, BW6-633, secp256k1, and NIST P-256 Fields"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.1.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/verifyhash/addition-chains"
+doi: "10.5281/zenodo.25175881"

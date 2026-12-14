@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-14T04:08:02Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "For each exponent, the strongest published chains I found are the ones the README already pins. For SQIsign these are the-sqisign sat64 fp_generic.c and ref/modarith (monty.py) chains. Example: p500_27 sqrt sat64 = 519, ref = 526; the Rust sqisign-verify crate (docs.rs/sqisign-verify 0.3.0, level5.rs) independently confirms 498S+28M = 526. For BLS24-315/317, BW6-633, secp256k1 and P-256 these are the gnark-crypto chains produced with mmcloughlin/addchain v0.4.0 (e.g., BW6-633 (p-4)/9 = 743, secp256r1 Fr (t-1)/2 = 289 with 51M). mmcloughlin/addchain results.md and briansmith.org cover only inversion exponents (secp256k1 Fp inversion 269, P-256 Fp 266), which are not among these 31 targets. I found no published chain that ties or beats any of the 31 release chains.",
+  "sources_checked": [
+    "https://github.com/mmcloughlin/addchain (results table: secp256k1 / P-256 inversion chains; no sqrt or cube-root chains for these exponents)",
+    "https://sources.debian.org/src/addchain/0.4.0-3/doc/results.md",
+    "https://briansmith.org/ecc-inversion-addition-chains-01 (secp256k1 / P-256 inversion chains only)",
+    "https://docs.rs/sqisign-verify/0.3.0/src/sqisign_verify/fp/level5.rs.html (p = 27*2^500-1: modpro uses 498S+27M, so sqrt costs 498S+28M = 526, inversion 500S+28M = 528. That matches the README's 'ref' baseline and is worse than the release)",
+    "https://eprint.iacr.org/2026/392 (cube roots in F_p^2 via a single F_p addition chain; no explicit chains for these exponents)",
+    "https://eprint.iacr.org/2025/1387 (addition chains for pairing final exponentiation; different primitive)",
+    "https://eprint.iacr.org/2026/2221 (SQIsign primes; no exponentiation chains)",
+    "https://wwwhomes.uni-bielefeld.de/achim/addition_chain_bibliography.html"
+  ]
+}

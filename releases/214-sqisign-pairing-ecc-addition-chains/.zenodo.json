@@ -1,0 +1,34 @@
+{
+  "title": "Shorter Constant-Time Addition Chains for NIST PQC SQIsign, BLS24-315, BLS24-317, BW6-633, secp256k1, and NIST P-256 Fields",
+  "upload_type": "software",
+  "description": "Thirty-one explicit, verified constant-time addition chains for square root, progenitor, Legendre, inversion, Tonelli-Shanks, and cube root exponentiations across NIST PQC Round-3 SQIsign (spec 2026-09-01: p324_3, p500_27, p664_17), BLS24-315, BLS24-317, BW6-633, secp256k1, and NIST P-256 (secp256r1), achieving -268 total operations and -255 field multiplications in aggregate relative to pinned live upstream baselines.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.1.0",
+  "keywords": [
+    "addition chains",
+    "constant-time cryptography",
+    "SQIsign",
+    "post-quantum cryptography",
+    "BLS24-315",
+    "BLS24-317",
+    "BW6-633",
+    "secp256k1",
+    "NIST P-256",
+    "secp256r1",
+    "finite field arithmetic"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/sqisign-pairing-ecc-addition-chains/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
