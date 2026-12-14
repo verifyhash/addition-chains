@@ -1,0 +1,35 @@
+{
+  "title": "Shorter Constant-Time Addition Chains for BLS12-381, BLS12-377, BN254, Pasta, and STARK Prime Fields",
+  "upload_type": "software",
+  "description": "Twenty-four explicit, verified constant-time addition chains for inversion, square root, hash-to-curve, cube root, and inverse Poseidon2 S-box exponentiations over BLS12-381, BLS12-377, BN254, Pallas, Vesta, Goldilocks, KoalaBear, and BabyBear prime fields, achieving -412 total operations and -397 multiplications in aggregate relative to pinned live upstream baselines.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "addition chains",
+    "constant-time cryptography",
+    "BLS12-381",
+    "BLS12-377",
+    "BN254",
+    "Pallas",
+    "Vesta",
+    "Goldilocks",
+    "BabyBear",
+    "KoalaBear",
+    "zero-knowledge proofs",
+    "finite field arithmetic"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/zk-stark-field-addition-chains/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
