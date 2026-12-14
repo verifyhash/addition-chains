@@ -1,0 +1,35 @@
+{
+  "title": "Shorter Constant-Time Addition Chains for BN254, Grumpkin, secp256k1, NIST P-256, MamaBear, NUMS P512d1, and SM2 Fields",
+  "upload_type": "software",
+  "description": "Eleven explicit, machine-verified constant-time addition chains for cube-root, Legendre, squared-inverse, and square-root exponentiations across BN254, Grumpkin, secp256k1, NIST P-256 (secp256r1), MamaBear, NUMS P512d1, and SM2 (sm2p256v1), achieving -56 total operations (-55 multiplications, -1 squarings) in aggregate relative to pinned live upstream source code in Consensys/gnark-crypto and randombit/botan.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.2.0",
+  "keywords": [
+    "addition chains",
+    "constant-time cryptography",
+    "BN254",
+    "Grumpkin",
+    "secp256k1",
+    "NIST P-256",
+    "secp256r1",
+    "MamaBear",
+    "NUMS P512d1",
+    "SM2",
+    "sm2p256v1",
+    "finite field arithmetic"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/ecc-zk-addition-chains-gnark-botan/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
